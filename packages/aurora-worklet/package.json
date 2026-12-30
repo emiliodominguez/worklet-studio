@@ -1,6 +1,6 @@
 {
 	"name": "aurora-worklet",
-	"version": "0.2.1",
+	"version": "0.2.2",
 	"description": "Sculptural ribbons of spectral light painted into CSS backgrounds.",
 	"type": "module",
 	"main": "worklet.js",

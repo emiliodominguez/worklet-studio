@@ -1,5 +1,11 @@
 # Changelog
 
+## Dependency update
+
+cursor-worklet 1.3.1, particles-worklet 1.3.1, kaleidoscope-worklet 0.3.1; all other worklets 0.2.2.
+
+- Development dependencies updated, which clears a critical Vite advisory. The published worklet files are unchanged.
+
 ## Motion pass
 
 cursor-worklet 1.3.0, particles-worklet 1.3.0, kaleidoscope-worklet 0.3.0; all other worklets 0.2.1.
